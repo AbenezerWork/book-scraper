@@ -1,0 +1,21 @@
+{
+  "name": "gutenberg-cache-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.7",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "eslint": "9.7.0",
+    "eslint-config-next": "14.2.7",
+    "typescript": "5.5.4"
+  }
+}
